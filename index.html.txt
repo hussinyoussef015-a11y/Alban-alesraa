@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ألبان الإسراء</title>
+  <style>
+    body { font-family: Tahoma, sans-serif; margin:0; padding:0; background:#f9fafb; color:#333; }
+    header { background:#fff; border-bottom:1px solid #ddd; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; }
+    header h1 { margin:0; font-size:20px; color:#0d6efd; }
+    nav a { margin:0 10px; text-decoration:none; color:#333; font-weight:bold; }
+    nav a:hover { color:#0d6efd; }
+    section { padding:40px 20px; max-width:900px; margin:auto; }
+    .hero { text-align:center; background:linear-gradient(to bottom,#eaf6ff,#fff); padding:60px 20px; }
+    .hero h2 { font-size:32px; color:#0d6efd; }
+    .products, .offers { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .card { background:#fff; border:1px solid #ddd; border-radius:10px; padding:20px; box-shadow:0 2px 4px rgba(0,0,0,0.1); }
+    .card h3 { margin-top:0; color:#0d6efd; }
+    .btn { display:inline-block; padding:10px 15px; background:#0d6efd; color:#fff; border-radius:6px; text-decoration:none; }
+    .btn:hover { background:#084298; }
+    footer { text-align:center; padding:20px; background:#fff; border-top:1px solid #ddd; margin-top:30px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍼 ألبان الإسراء</h1>
+  <nav>
+    <a href="#products">المنتجات</a>
+    <a href="#offers">العروض</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>طازج كل يوم — ألبان الإسراء</h2>
+  <p>أجود أنواع الحليب، الجبن، الزبادي والقشطة — منتجات طبيعية بنوصلها لحد باب بيتك.</p>
+  <a class="btn" href="https://wa.me/201032679344" target="_blank">اطلب عبر واتساب</a>
+  <a class="btn" href="tel:01032679344">اتصال مباشر</a>
+</section>
+
+<section id="products">
+  <h2>🛒 منتجاتنا</h2>
+  <div class="products">
+    <div class="card"><h3>حليب طازج</h3><p>EGP 35 / لتر</p></div>
+    <div class="card"><h3>جبنة قريش</h3><p>EGP 75 / كجم</p></div>
+    <div class="card"><h3>زبادي بلدي</h3><p>EGP 12 / علبة</p></div>
+    <div class="card"><h3>قشطة فلاحي</h3><p>EGP 55 / 250 جم</p></div>
+  </div>
+</section>
+
+<section id="offers">
+  <h2>🔥 عروض الأسبوع</h2>
+  <div class="offers">
+    <div class="card"><h3>باقة الفطور</h3><p>حليب 2 لتر + جبنة قريش 500 جم + زبادي 4 علب</p><p><b>EGP 180</b></p></div>
+    <div class="card"><h3>باقة العيلة</h3><p>حليب 3 لتر + جبنة رومي 1 كجم + قشطة 500 جم</p><p><b>EGP 540</b></p></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>ℹ️ من نحن</h2>
+  <p>في ألبان الإسراء نؤمن أن الطزاجة هي سر الطعم الحقيقي. بنختار مصادرنا بعناية ونضمنلك منتجات طبيعية 100%.</p>
+</section>
+
+<section id="contact">
+  <h2>📞 تواصل معنا</h2>
+  <p>📍 <a href="https://maps.app.goo.gl/9aEsoZ32rH6PDbs39" target="_blank">موقعنا على الخرائط</a></p>
+  <p>📱 <a href="tel:01032679344">01032679344</a></p>
+  <p>💬 <a href="https://wa.me/201032679344" target="_blank">واتساب سريع</a></p>
+</section>
+
+<footer>
+  <p>© 2025 ألبان الإسراء — جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
